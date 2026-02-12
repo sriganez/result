@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anna University - COE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#4a4a4a;
+}
+
+.wrapper{
+    width:900px;
+    margin:40px auto;
+    background:#ffffff;
+    border-radius:4px;
+    overflow:hidden;
+}
+
+.top-header{
+    text-align:center;
+    padding:15px 10px;
+    border-bottom:2px solid #1b9e9e;
+}
+
+.top-header h1{
+    font-size:20px;
+}
+
+.top-header p{
+    font-size:13px;
+}
+
+.welcome{
+    background:#2aa6a6;
+    color:white;
+    text-align:center;
+    padding:35px 10px;
+}
+
+.login-area{
+    display:flex;
+    justify-content:space-between;
+    padding:25px;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.login-box{
+    background:#333333;
+    color:white;
+    width:260px;
+    padding:15px;
+    border-radius:4px;
+}
+
+.login-box h3{
+    font-size:14px;
+    margin-bottom:12px;
+    color:#5ad1e0;
+}
+
+.login-box label{
+    font-size:12px;
+}
+
+.login-box input{
+    width:100%;
+    padding:6px;
+    margin:5px 0 8px 0;
+    border:none;
+    border-radius:2px;
+}
+
+.captcha{
+    background:#ffffff;
+    color:#000;
+    font-size:22px;
+    letter-spacing:4px;
+    text-align:center;
+    padding:8px;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.login-btn{
+    background:#1b9e9e;
+    color:white;
+    border:none;
+    padding:6px 14px;
+    font-size:12px;
+    border-radius:3px;
+    float:right;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#158585;
+}
+
+.notice-box{
+    width:260px;
+    border:1px solid #cccccc;
+    border-radius:4px;
+}
+
+.notice-header{
+    background:#1b9e9e;
+    color:white;
+    font-size:12px;
+    padding:6px;
+}
+
+.notice-content{
+    padding:10px;
+    font-size:12px;
+    color:red;
+    line-height:1.5;
+}
+
+.footer{
+    background:#1b9e9e;
+    color:white;
+    text-align:center;
+    font-size:11px;
+    padding:8px;
+    margin-top:20px;
+}
+
+@media(max-width:950px){
+    .wrapper{
+        width:95%;
+    }
+
+    .login-area{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .login-box,
+    .notice-box{
+        width:100%;
+        max-width:350px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="top-header">
+        <h1>Anna University, Chennai</h1>
+        <p>Office of the Controller of Examinations</p>
+        <p>Pre - Examination Monitoring System</p>
+    </div>
+
+    <div class="welcome">
+        <h2>Welcome to Office of the Controller of Examinations</h2>
+        <p>Pre-Examination Monitoring System</p>
+    </div>
+
+    <div class="login-area">
+
+        <!-- Institution Login -->
+        <div class="login-box">
+            <h3>Institution / Staff login</h3>
+
+            <label>Institution / Staff Code:</label>
+            <input type="text">
+
+            <label>Password:</label>
+            <input type="password">
+
+            <label>Enter the Captcha:</label>
+            <input type="text">
+
+            <div class="captcha">YPLJNG</div>
+
+            <button class="login-btn">Login</button>
+        </div>
+
+        <!-- Student Login -->
+        <div class="login-box">
+            <h3>Student login</h3>
+
+            <!-- 🔥 FORM ADDED HERE -->
+            <form action="result.html">
+                <label>Register Number:</label>
+                <input type="text" required>
+
+                <label>Date of Birth [DD-MM-YYYY]:</label>
+                <input type="text" required>
+
+                <label>Enter the Captcha:</label>
+                <input type="text" required>
+
+                <div class="captcha">JZHDG</div>
+
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+        </div>
+
+        <!-- Notice -->
+        <div class="notice-box">
+            <div class="notice-header">
+                Attention! All Institutions [ View All ]
+            </div>
+            <div class="notice-content">
+                Kind Attention to the Institutions: Academic and Assessment Schedule –
+                April/May 2026 Examinations (Even Semester) – Click Here
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Designed and developed by National Informatics Centre, Chennai.
+        Optimized for 1024 x 768 resolution.
+    </div>
+
+</div>
+
+</body>
+</html>
